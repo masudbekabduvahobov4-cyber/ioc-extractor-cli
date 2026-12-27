@@ -1,2 +1,8 @@
 # ioc-extractor-cli
-CLI utility to extract, defang, and export IPv4 addresses, domains, URLs, and file hashes from logs and reports.
+
+CLI utility written in Python to extract, defang, and export IOCs (IPv4, domains, URLs, and hashes) from security logs and incident notes.
+
+## Usage
+```bash
+python3 ioc_extractor.py samples/incident_note.txt
+```
